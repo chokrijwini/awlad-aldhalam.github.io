@@ -1,0 +1,2 @@
+موقع ثابت باللغة العربية. ارفع محتويات المجلد إلى مستودع GitHub عام ثم فعّل Pages من Settings > Pages > Deploy from a branch > main / root. اختبر الروابط قبل توليد QR. الصور الحقيقية والصوتيات غير مضافة. لا تغيّر أسماء الصفحات بعد الطباعة.
+https://docs.github.com/en/pages
